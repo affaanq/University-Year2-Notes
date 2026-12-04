@@ -115,7 +115,6 @@ http://127.0.0.1:5500
 
 https://dfyne-facilities.vercel.app
 
-  
 
 Allowed Web Origins:
 
