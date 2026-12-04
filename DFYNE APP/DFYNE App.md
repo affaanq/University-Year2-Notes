@@ -130,7 +130,6 @@ https://dfyne-facilities.vercel.app
 
 The Firebase project is `dfynecleaners`. The repository includes:
 - [firebase.json](firebase.json), which points Firebase CLI to Functions and
-
 Firestore rules.
 - [.firebaserc](.firebaserc), which selects the Firebase project.
 
