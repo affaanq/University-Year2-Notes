@@ -132,7 +132,6 @@ The Firebase project is `dfynecleaners`. The repository includes:
 - [firebase.json](firebase.json), which points Firebase CLI to Functions and
 
 Firestore rules.
-
 - [.firebaserc](.firebaserc), which selects the Firebase project.
 
 - [functions/package.json](functions/package.json), which declares the
