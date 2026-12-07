@@ -126,7 +126,6 @@ https://dfyne-facilities.vercel.app
 
 ## Firebase setup
 
-  
 
 The Firebase project is `dfynecleaners`. The repository includes:
 - [firebase.json](firebase.json), which points Firebase CLI to Functions and
