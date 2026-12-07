@@ -139,8 +139,6 @@ Functions dependencies and Node.js 22 runtime.
 
 Install the Firebase CLI or run it through `npx`:
 
-  
-
 ```bash
 
 npx firebase-tools login
