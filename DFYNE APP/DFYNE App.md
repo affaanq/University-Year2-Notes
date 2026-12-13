@@ -124,7 +124,7 @@ https://dfyne-facilities.vercel.app
 
   
 
-## Firebase setup
+## Firebase setupq
 
 
 The Firebase project is `dfynecleaners`. The repository includes:
