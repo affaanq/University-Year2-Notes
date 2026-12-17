@@ -48,8 +48,6 @@ FS -->|Firestore rules| D[Tasks and completion data]
 
 
 
-  
-
 ## Authentication files
 
   
