@@ -2,8 +2,6 @@
 ## Architecture  
 
 The application uses Auth0 as the user-facing identity provider. Because the
-
-
 frontend writes to Firestore, a Firebase Cloud Function exchanges the verified
 
 Auth0 identity for a Firebase custom token. Firebase Authentication then gives
