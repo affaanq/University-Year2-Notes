@@ -6,6 +6,7 @@ frontend writes to Firestore, a Firebase Cloud Function exchanges the verified
 Auth0 identity for a Firebase custom token. Firebase Authentication then gives
 
 
+
 Firestore security rules an authenticated `request.auth` context.
 
 
